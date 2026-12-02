@@ -1,0 +1,96 @@
+{
+  "sources": [
+    {"sourceId": 101, "name": "财经观察样刊", "kind": "news"},
+    {"sourceId": 102, "name": "国际经济样刊", "kind": "news"},
+    {"sourceId": 201, "name": "应用经济学样刊", "kind": "papers"},
+    {"sourceId": 202, "name": "环境经济学样刊", "kind": "papers"},
+    {"sourceId": 301, "name": "能源政策模拟研究室", "kind": "thinktanks"},
+    {"sourceId": 302, "name": "贸易政策模拟研究室", "kind": "thinktanks"},
+    {"sourceId": 303, "name": "公共财政模拟研究室", "kind": "thinktanks"}
+  ],
+  "items": [
+    {
+      "id": 11001, "sourceId": 101, "publishTime": "2026-11-28T16:20:00", "country": "中国",
+      "title": "模拟电力交易试点公布一周能源采购数据",
+      "summary": "样本交易周内，试点企业将一部分用电移至午间。公开表格仅覆盖参与试点的企业。"
+    },
+    {
+      "id": 11002, "sourceId": 101, "publishTime": "2026-11-28T09:00:00", "country": "中国",
+      "title": "样本口岸新增贸易单证核验窗口", "summary": null
+    },
+    {
+      "id": 11003, "sourceId": 102, "publishTime": "2026-11-28T14:30:00", "country": "德国",
+      "title": "模拟园区发布储能设备能源调度记录",
+      "summary": "园区在两个工作日记录电池充放电计划，并公布峰时用电变化。"
+    },
+    {
+      "id": 11004, "sourceId": 101, "publishTime": "2026-11-27T10:00:00", "country": "中国",
+      "title": "模拟园区开始登记能源用量",
+      "summary": "园区按小时登记三家企业的购电量，首批数据次日发布。"
+    },
+    {
+      "id": 11005, "sourceId": 101, "publishTime": "2026-11-28T18:40:00", "country": "中国",
+      "title": "模拟甲市披露下月政府债务到期安排",
+      "summary": "模拟甲市财政部门披露，下月有两笔地方政府债券到期，拟分期安排偿还。本条新闻摘要未提供再融资规模。"
+    },
+    {
+      "id": 21001, "sourceId": 201, "publishTime": "2026-11-28T10:15:00", "country": "中国",
+      "title": "分时电价与工业能源需求的样本研究",
+      "abstract": "根据模拟企业面板，研究比较午间和晚间的负荷变化。自愿参与试点的企业限制了外推范围。",
+      "journal": "应用经济学样刊", "doi": null
+    },
+    {
+      "id": 21002, "sourceId": 202, "publishTime": "2026-11-28T08:00:00", "country": "中国",
+      "title": "碳循环核算中的产业能源投入",
+      "abstract": "作者用合成投入产出表讨论碳循环核算边界，并比较两种能源投入分配方法。",
+      "journal": "环境经济学样刊", "doi": null
+    },
+    {
+      "id": 21003, "sourceId": 202, "publishTime": "2026-11-26T15:00:00", "country": "德国",
+      "title": "季节性温差对碳循环通量估算的影响",
+      "abstract": null, "journal": "环境经济学样刊", "doi": null
+    },
+    {
+      "id": 21004, "sourceId": 201, "publishTime": "2026-11-27T11:00:00", "country": "中国",
+      "title": "贸易企业通关时间的测量误差",
+      "abstract": "用模拟申报记录比较按日统计和按小时统计的差异。",
+      "journal": null, "doi": null
+    },
+    {
+      "id": 21005, "sourceId": 201, "publishTime": "2026-11-28T12:30:00", "country": "中国",
+      "title": "地方政府债务期限结构与再融资成本",
+      "abstract": "作者以十二个虚构城市为样本，观察到短期到期占比较高的城市融资成本也较高。相关性尚不足以判断因果或推断甲市成本。",
+      "journal": "应用经济学样刊", "doi": null
+    },
+    {
+      "id": 21006, "sourceId": 201, "publishTime": "2026-11-28T12:00:00", "country": "中国",
+      "title": "地方政府债务期限结构与再融资成本",
+      "abstract": "作者以十二个虚构城市为样本，观察到短期到期占比较高的城市融资成本也较高。",
+      "journal": "应用经济学样刊", "doi": null
+    },
+    {
+      "id": 31001, "sourceId": 301, "publishTime": "2026-11-28T11:30:00", "country": "中国",
+      "title": "能源需求响应试点的评估建议",
+      "summary": "研究室建议在扩大试点前，分别评估企业用电成本、峰时负荷以及退出试点的比例。",
+      "institution": "能源政策模拟研究室"
+    },
+    {
+      "id": 31002, "sourceId": 302, "publishTime": "2026-11-28T09:10:00", "country": "中国",
+      "title": "贸易单证电子化的政策选项",
+      "summary": "研究室建议在口岸试点保留人工复核，同时观察单证办理时间。",
+      "institution": "贸易政策模拟研究室"
+    },
+    {
+      "id": 31003, "sourceId": 301, "publishTime": "2026-11-27T15:30:00", "country": "德国",
+      "title": "园区储能参与能源市场的情景分析",
+      "summary": "报告在两套模拟电价下比较储能利用率，成本结果依赖循环寿命假设。",
+      "institution": null
+    },
+    {
+      "id": 31004, "sourceId": 303, "publishTime": "2026-11-28T15:00:00", "country": "中国",
+      "title": "政府债务到期披露与滚动测算建议",
+      "summary": "研究室建议按季披露地方政府债务到期分布，并对不同利率情景开展压力测试。本条摘要未说明甲市是否采用这些建议。",
+      "institution": "公共财政模拟研究室"
+    }
+  ]
+}
